@@ -121,7 +121,7 @@ const PORTFOLIO_DATA = {
 
   // [MODIFIER ICI] À propos. Portrait idéal : 1200x1500 (4:5)
   about: {
-    portrait: "portrait.jpg",, // [MODIFIER ICI] image
+    portrait: "Profil.TIF",, // [MODIFIER ICI] image
     lead: "Je transforme des idées en images claires, soignées et mémorables.",           // [MODIFIER ICI]
     bio: "Designer graphique basé à Kinshasa, je crée des identités visuelles, des supports de communication et des visuels de packaging pour des entreprises, des startups et des événements. Je travaille aussi sur mes propres projets, comme l'application Karibu.", // [MODIFIER ICI]
     approach: "Je pars toujours de votre objectif avant de dessiner quoi que ce soit. Mon travail est simple, lisible et cohérent, et je reste proche de mes clients à chaque étape pour que le résultat leur ressemble vraiment.", // [MODIFIER ICI]
