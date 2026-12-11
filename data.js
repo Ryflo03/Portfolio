@@ -11,14 +11,14 @@ const ph = (w, h, label) => `https://placehold.co/${w}x${h}/E5E5E0/666660?text=$
 const PORTFOLIO_DATA = {
 
   // [MODIFIER ICI] Identité & coordonnées
-  brand: "Votre Nom / Studio",                       // [MODIFIER ICI] affiché en haut à gauche
-  email: "contact@votrestudio.com",                  // [MODIFIER ICI]
-  whatsapp: "243000000000",                          // [MODIFIER ICI] numéro international, sans + ni espaces
+  brand: "Flory Mpoyi / RYFLO KREA",                       // [MODIFIER ICI] affiché en haut à gauche
+  email: "mpoyi.fm@gmail.com",                  // [MODIFIER ICI]
+  whatsapp: "243833810857",                          // [MODIFIER ICI] numéro international, sans + ni espaces
   whatsappMessage: "Bonjour, j'ai vu votre portfolio et j'aimerais discuter d'un projet.",
   social: [                                          // [MODIFIER ICI] liens réseaux
-    { label: "Behance",   url: "https://www.behance.net/votreprofil" },
+    { label: "Facebook",   url: "https://www.facebook.com/people/Flory-Mpoyi/pfbid0Za25HTABTxTFQrndqchvDHoqC3NWVwRyzD3NQx7eQEqFMgJpCdT218mffsKoA9ntl/" },
     { label: "LinkedIn",  url: "https://www.linkedin.com/in/votreprofil" },
-    { label: "Instagram", url: "https://www.instagram.com/votreprofil" }
+    { label: "Instagram", url: "https://www.instagram.com/iamryfl0" }
   ],
 
   // [MODIFIER ICI] Navigation
