@@ -87,15 +87,11 @@
 
   /* Footer */
   $('footTitle').textContent = D.footer.title;
-  $('copyMail').textContent = D.footer.copyText;
+  $('mailBtn').textContent = D.footer.mailLabel;
+  $('mailBtn').href = `mailto:${D.email}?subject=${encodeURIComponent(D.footer.mailSubject)}&body=${encodeURIComponent(D.footer.mailBody)}`;
   $('footWa').href = wa;
   $('copy').textContent = D.footer.copyright;
   D.social.forEach(s => { const a = el('a', '', esc(s.label)); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; $('social').appendChild(a); });
-  $('copyMail').onclick = async () => {
-    try { await navigator.clipboard.writeText(D.email); }
-    catch { const t = el('textarea'); t.value = D.email; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
-    $('toast').classList.add('show'); setTimeout(() => $('toast').classList.remove('show'), 1800);
-  };
 
   /* Nav : ombre au scroll + menu mobile */
   addEventListener('scroll', () => $('nav').classList.toggle('scrolled', scrollY > 10), { passive: true });
