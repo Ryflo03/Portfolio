@@ -12,12 +12,12 @@ const PORTFOLIO_DATA = {
 
   // [MODIFIER ICI] Identité & coordonnées
   brand: "Flory MPOYI",                       // [MODIFIER ICI] affiché en haut à gauche
-  email: "mpoyi.fm@gmail.com",                  // [MODIFIER ICI]
-  whatsapp: "243833810857",                          // [MODIFIER ICI] numéro international, sans + ni espaces
-  whatsappMessage: "Bonjour, j'ai vu votre portfolio et j'aimerais discuter d'un projet.",
-  social: [                                          // [MODIFIER ICI] liens réseaux
+  email: "mpoyi.fm@gmail.com",                // [MODIFIER ICI] le bouton e-mail ouvre la messagerie vers cette adresse
+  whatsapp: "243833810857",                   // [MODIFIER ICI] numéro international, sans + ni espaces
+  whatsappMessage: "Bonjour, j'ai vu votre portfolio et j'aimerais discuter d'un projet.", // [MODIFIER ICI]
+  social: [                                   // [MODIFIER ICI] liens réseaux
     { label: "Facebook",   url: "https://www.facebook.com/people/Flory-Mpoyi/pfbid0Za25HTABTxTFQrndqchvDHoqC3NWVwRyzD3NQx7eQEqFMgJpCdT218mffsKoA9ntl/" },
-    { label: "LinkedIn",  url: "https://www.linkedin.com/in/votreprofil" },
+    { label: "LinkedIn",  url: "https://www.linkedin.com/in/votreprofil" },   // [MODIFIER ICI] mettez votre vrai profil
     { label: "Instagram", url: "https://www.instagram.com/iamryfl0" }
   ],
 
@@ -35,7 +35,7 @@ const PORTFOLIO_DATA = {
     available: true,                                 // false = badge masqué
     availableText: "Disponible pour nouveaux projets",
     title: "Identité visuelle, Design graphique, Packaging & 3D.", // [MODIFIER ICI]
-    subtitle: "Designer graphique et créateur visuel basé à Kinshasa. J’accompagne les entreprises et startups de l'idée initiale jusqu'au lancement digital et physique.",
+    subtitle: "Designer graphique et créateur visuel basé à Kinshasa. J’accompagne les entreprises et startups de l'idée initiale jusqu'au lancement digital et physique.", // [MODIFIER ICI]
     ctaProjects: "Voir mes projets",
     ctaContact: "Discuter sur WhatsApp"
   },
@@ -44,63 +44,64 @@ const PORTFOLIO_DATA = {
   filters: ["Tous", "Identité Visuelle", "Design Graphique", "Packaging & 3D"],
 
   // [MODIFIER ICI] 4 projets phares. Image principale idéale : 1600x1067 ; secondaires : 1200x800
+  // Pour chaque projet : client, role, year, tools, tagline et les 4 blocs de texte sont modifiables.
   projects: [
     {
       id: "buki", title: "Buki", categories: ["Identité Visuelle", "Design Graphique"],
-      tagline: "[À COMPLÉTER : une phrase d'accroche]",
-      cover: ph(1600, 1067, "Visuel Buki"),
-      gallery: [ph(1200, 800, "Buki 2"), ph(1200, 800, "Buki 3"), ph(1200, 800, "Buki 4")],
-      client: "[À COMPLÉTER : client]", role: "[À COMPLÉTER : rôle]", year: "2026", tools: "Figma, Illustrator",
-      context: "[À COMPLÉTER : contexte du projet et défi principal à relever.]",
-      direction: "[À COMPLÉTER : concept, couleurs, typographies, intentions.]",
-      deliverables: "[À COMPLÉTER : logo, charte graphique, maquettes d'interface...]",
-      impact: "[À COMPLÉTER : résultats, chiffres, retours du client.]"
+      tagline: "Une identité claire et mémorable, pensée pour se décliner partout.",   // [MODIFIER ICI]
+      cover: ph(1600, 1067, "Visuel Buki"),                                           // [MODIFIER ICI] image
+      gallery: [ph(1200, 800, "Buki 2"), ph(1200, 800, "Buki 3"), ph(1200, 800, "Buki 4")], // [MODIFIER ICI] images
+      client: "Buki", role: "Direction artistique, identité visuelle", year: "2026", tools: "Illustrator, Figma, Photoshop", // [MODIFIER ICI]
+      context: "Buki avait besoin d'une image de marque distinctive pour se faire reconnaître dès son lancement. Le défi : rester simple et lisible tout en se démarquant d'un marché où beaucoup de marques se ressemblent.", // [MODIFIER ICI]
+      direction: "Un logo épuré, une palette limitée et une typographie lisible. Chaque choix visuel a été testé sur plusieurs supports pour garantir la cohérence, du petit écran de téléphone à l'affiche.", // [MODIFIER ICI]
+      deliverables: "Logo et déclinaisons, palette de couleurs, choix typographiques, charte graphique, modèles de supports de communication.", // [MODIFIER ICI]
+      impact: "Une identité cohérente, facile à appliquer par l'équipe, qui rend la marque immédiatement reconnaissable sur tous ses supports." // [MODIFIER ICI]
     },
     {
       id: "karibu", title: "Karibu", categories: ["Design Graphique"],
-      tagline: "[À COMPLÉTER : une phrase d'accroche]",
-      cover: ph(1600, 1067, "Visuel Karibu"),
-      gallery: [ph(1200, 800, "Karibu 2"), ph(1200, 800, "Karibu 3"), ph(1200, 800, "Karibu 4")],
-      client: "[À COMPLÉTER : client]", role: "[À COMPLÉTER : rôle]", year: "2026", tools: "Figma",
-      context: "[À COMPLÉTER : contexte du projet et défi principal à relever.]",
-      direction: "[À COMPLÉTER : parcours utilisateur, design system, choix d'interface.]",
-      deliverables: "[À COMPLÉTER : wireframes, maquettes, prototype cliquable...]",
-      impact: "[À COMPLÉTER : résultats des tests, nombre d'utilisateurs, retours.]"
+      tagline: "L'application qui simplifie l'organisation d'événements.",              // [MODIFIER ICI]
+      cover: ph(1600, 1067, "Visuel Karibu"),                                         // [MODIFIER ICI] image
+      gallery: [ph(1200, 800, "Karibu 2"), ph(1200, 800, "Karibu 3"), ph(1200, 800, "Karibu 4")], // [MODIFIER ICI] images
+      client: "Projet personnel (Karibu by ryflo)", role: "Conception de l'application et du design", year: "2026", tools: "Figma, Illustrator", // [MODIFIER ICI]
+      context: "Karibu aide à créer et gérer des événements (mariages, conférences, soirées) : invitations, réponses des invités et organisation. Le défi : proposer une expérience aussi fluide et soignée que les grandes applications du quotidien.", // [MODIFIER ICI]
+      direction: "Un univers noir, blanc et doré tiré du logo, des écrans aérés et des chargements en formes grisées plutôt qu'un indicateur qui tourne. Le tout suit un système de composants cohérent d'un écran à l'autre.", // [MODIFIER ICI]
+      deliverables: "Logo en trois versions, maquettes de l'application, système de composants, parcours de création d'un événement.", // [MODIFIER ICI]
+      impact: "L'application est en phase de test avec de premiers utilisateurs, dont les retours guident les prochaines améliorations de l'interface." // [MODIFIER ICI]
     },
     {
       id: "imani", title: "Imani", categories: ["Identité Visuelle", "Packaging & 3D"],
-      tagline: "[À COMPLÉTER : une phrase d'accroche]",
-      cover: ph(1600, 1067, "Visuel Imani"),
-      gallery: [ph(1200, 800, "Imani 2"), ph(1200, 800, "Imani 3"), ph(1200, 800, "Imani 4")],
-      client: "[À COMPLÉTER : client]", role: "[À COMPLÉTER : rôle]", year: "2026", tools: "Illustrator, Photoshop, Mockups 3D",
-      context: "[À COMPLÉTER : contexte du projet et défi principal à relever.]",
-      direction: "[À COMPLÉTER : univers de marque, matières, couleurs, packaging.]",
-      deliverables: "[À COMPLÉTER : logo, packaging, mockups 3D, supports de communication...]",
-      impact: "[À COMPLÉTER : résultats, lancement, retours du client.]"
+      tagline: "Une marque et un emballage qui donnent envie de prendre le produit en main.", // [MODIFIER ICI]
+      cover: ph(1600, 1067, "Visuel Imani"),                                          // [MODIFIER ICI] image
+      gallery: [ph(1200, 800, "Imani 2"), ph(1200, 800, "Imani 3"), ph(1200, 800, "Imani 4")], // [MODIFIER ICI] images
+      client: "Imani", role: "Identité visuelle, packaging, mockups 3D", year: "2026", tools: "Illustrator, Photoshop, Mockups 3D", // [MODIFIER ICI]
+      context: "Imani souhaitait lancer un produit avec une présence forte en rayon comme en ligne. Le défi : créer une marque crédible et un packaging qui se remarque sans surcharger.", // [MODIFIER ICI]
+      direction: "Un univers de marque chaleureux, des couleurs franches et un packaging aux formes simples. Des mockups 3D réalistes ont permis de valider le rendu avant toute impression.", // [MODIFIER ICI]
+      deliverables: "Logo, charte graphique, design du packaging, mockups 3D, visuels produit pour les réseaux sociaux, fichiers prêts à imprimer.", // [MODIFIER ICI]
+      impact: "Un lancement appuyé par des visuels professionnels, et un packaging validé avant production, ce qui a évité les mauvaises surprises à l'impression." // [MODIFIER ICI]
     },
     {
       id: "yekola", title: "Yekola", categories: ["Identité Visuelle", "Design Graphique"],
-      tagline: "[À COMPLÉTER : une phrase d'accroche]",
-      cover: ph(1600, 1067, "Visuel Yekola"),
-      gallery: [ph(1200, 800, "Yekola 2"), ph(1200, 800, "Yekola 3"), ph(1200, 800, "Yekola 4")],
-      client: "[À COMPLÉTER : client]", role: "[À COMPLÉTER : rôle]", year: "2026", tools: "Figma, Illustrator",
-      context: "[À COMPLÉTER : contexte du projet et défi principal à relever.]",
-      direction: "[À COMPLÉTER : identité, ton, système d'interface.]",
-      deliverables: "[À COMPLÉTER : identité visuelle, interface, guide de marque...]",
-      impact: "[À COMPLÉTER : résultats, adoption, retours du client.]"
+      tagline: "Une identité accessible et moderne pour l'éducation.",                  // [MODIFIER ICI]
+      cover: ph(1600, 1067, "Visuel Yekola"),                                         // [MODIFIER ICI] image
+      gallery: [ph(1200, 800, "Yekola 2"), ph(1200, 800, "Yekola 3"), ph(1200, 800, "Yekola 4")], // [MODIFIER ICI] images
+      client: "Yekola", role: "Identité visuelle, supports graphiques", year: "2026", tools: "Illustrator, Figma, Photoshop", // [MODIFIER ICI]
+      context: "Yekola avait besoin d'une identité qui inspire confiance aux familles tout en restant moderne et proche des jeunes. Le défi : trouver un ton sérieux sans être froid.", // [MODIFIER ICI]
+      direction: "Des formes arrondies, des couleurs vives mais maîtrisées et une typographie très lisible. Le ton visuel est accueillant et le système graphique reste simple à reproduire.", // [MODIFIER ICI]
+      deliverables: "Logo, charte graphique, guide de marque, affiches et visuels pour les réseaux sociaux.", // [MODIFIER ICI]
+      impact: "Une image de marque unifiée sur tous les supports, plus facile à reconnaître et à utiliser par l'équipe au quotidien." // [MODIFIER ICI]
     }
   ],
 
   // [MODIFIER ICI] Galerie (6 à 8 visuels). Hauteurs variées = effet masonry.
   gallery: [
-    { src: ph(900, 1200, "Affiche"),        caption: "Affiche — [À COMPLÉTER : titre]" },
-    { src: ph(1200, 800, "Couverture"),     caption: "Couverture événementielle — [À COMPLÉTER]" },
-    { src: ph(1000, 1000, "Reseaux"),       caption: "Visuel réseaux sociaux — [À COMPLÉTER]" },
-    { src: ph(800, 1100, "Flyer"),          caption: "Flyer — [À COMPLÉTER]" },
-    { src: ph(1200, 800, "Couverture 2"),   caption: "Couverture événementielle — [À COMPLÉTER]" },
-    { src: ph(900, 1200, "Affiche 2"),      caption: "Affiche — [À COMPLÉTER]" },
-    { src: ph(1000, 1000, "Reseaux 2"),     caption: "Visuel réseaux sociaux — [À COMPLÉTER]" },
-    { src: ph(800, 1100, "Flyer 2"),        caption: "Flyer — [À COMPLÉTER]" }
+    { src: ph(900, 1200, "Affiche"),        caption: "Affiche événementielle" },        // [MODIFIER ICI] image + légende
+    { src: ph(1200, 800, "Couverture"),     caption: "Couverture d'événement" },
+    { src: ph(1000, 1000, "Reseaux"),       caption: "Visuel pour réseaux sociaux" },
+    { src: ph(800, 1100, "Flyer"),          caption: "Flyer promotionnel" },
+    { src: ph(1200, 800, "Couverture 2"),   caption: "Couverture d'événement" },
+    { src: ph(900, 1200, "Affiche 2"),      caption: "Affiche de concert" },
+    { src: ph(1000, 1000, "Reseaux 2"),     caption: "Série de publications pour une marque" },
+    { src: ph(800, 1100, "Flyer 2"),        caption: "Flyer d'invitation" }
   ],
 
   // [MODIFIER ICI] Services
@@ -112,21 +113,27 @@ const PORTFOLIO_DATA = {
 
   // [MODIFIER ICI] Processus
   process: [
-    { title: "Découverte",          text: "[À COMPLÉTER : brief, objectifs, audit]" },
-    { title: "Direction créative",  text: "[À COMPLÉTER : pistes, moodboards]" },
-    { title: "Conception",          text: "[À COMPLÉTER : design, itérations]" },
-    { title: "Livraison",           text: "[À COMPLÉTER : fichiers, suivi]" }
+    { title: "Découverte",          text: "On échange sur votre projet, vos objectifs et votre public." },   // [MODIFIER ICI]
+    { title: "Direction créative",  text: "Je propose des pistes et un moodboard à valider ensemble." },
+    { title: "Conception",          text: "Je crée les visuels, puis on ajuste en quelques allers-retours." },
+    { title: "Livraison",           text: "Vous recevez tous les fichiers prêts à l'emploi, avec un suivi." }
   ],
 
   // [MODIFIER ICI] À propos. Portrait idéal : 1200x1500 (4:5)
   about: {
-    portrait: "https://placehold.co/1200x1500/E5E5E0/666660?text=Portrait+4:5+1200x1500",
-    lead: "[À COMPLÉTER : une phrase forte qui résume qui vous êtes.]",
-    bio: "[À COMPLÉTER : parcours, formation, expériences, ville.]",
-    approach: "[À COMPLÉTER : votre approche du design, vos valeurs, votre façon de travailler avec les clients.]",
-    tools: ["Photoshop", "Illustrator", "Figma", "Affinity"]
+    portrait: "https://placehold.co/1200x1500/E5E5E0/666660?text=Portrait+4:5+1200x1500", // [MODIFIER ICI] image
+    lead: "Je transforme des idées en images claires, soignées et mémorables.",           // [MODIFIER ICI]
+    bio: "Designer graphique basé à Kinshasa, je crée des identités visuelles, des supports de communication et des visuels de packaging pour des entreprises, des startups et des événements. Je travaille aussi sur mes propres projets, comme l'application Karibu.", // [MODIFIER ICI]
+    approach: "Je pars toujours de votre objectif avant de dessiner quoi que ce soit. Mon travail est simple, lisible et cohérent, et je reste proche de mes clients à chaque étape pour que le résultat leur ressemble vraiment.", // [MODIFIER ICI]
+    tools: ["Photoshop", "Illustrator", "Figma", "Affinity"]                             // [MODIFIER ICI]
   },
 
-  // [MODIFIER ICI] Footer
-  footer: { title: "Parlons de votre prochain projet.", copyText: "Copier l'adresse e-mail", copyright: "© 2026 Flory MPOYI" }
+  // [MODIFIER ICI] Footer (le bouton e-mail ouvre la messagerie avec un message prérempli)
+  footer: {
+    title: "Parlons de votre prochain projet.",                                          // [MODIFIER ICI]
+    mailLabel: "M'écrire un e-mail",                                                     // [MODIFIER ICI] texte du bouton
+    mailSubject: "Nouveau projet — prise de contact",                                    // [MODIFIER ICI] objet du mail
+    mailBody: "Bonjour Flory,\n\nJ'ai vu votre portfolio et j'aimerais discuter d'un projet :\n\n- Type de projet :\n- Délai souhaité :\n- Budget approximatif :\n\nMerci !", // [MODIFIER ICI] message prérempli
+    copyright: "© 2026 Flory MPOYI"                                                      // [MODIFIER ICI]
+  }
 };
