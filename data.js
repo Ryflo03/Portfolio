@@ -34,14 +34,14 @@ const PORTFOLIO_DATA = {
   hero: {
     available: true,                                 // false = badge masqué
     availableText: "Disponible pour nouveaux projets",
-    title: "Identité visuelle, UI/UX & Mockups 3D.", // [MODIFIER ICI]
-    subtitle: "[À COMPLÉTER : deux lignes maximum sur votre positionnement et le type de marques que vous accompagnez.]",
+    title: "Identité visuelle, Design graphique, Packaging & 3D.", // [MODIFIER ICI]
+    subtitle: "[Designer graphique, UI/UX et créateur visuel basé à Kinshasa. J’accompagne les entreprises et startups de l'idée initiale jusqu'au lancement digital et physique.",
     ctaProjects: "Voir mes projets",
     ctaContact: "Discuter sur WhatsApp"
   },
 
   // Filtres (les noms doivent correspondre aux catégories des projets)
-  filters: ["Tous", "Identité Visuelle", "UI/UX Design", "Packaging & 3D"],
+  filters: ["Tous", "Identité Visuelle", "Design Graphique", "Packaging & 3D"],
 
   // [MODIFIER ICI] 4 projets phares. Image principale idéale : 1600x1067 ; secondaires : 1200x800
   projects: [
