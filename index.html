@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Designer graphique</title>
+<meta name="description" content="Portfolio : identité visuelle, UI/UX et mockups 3D.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#top" class="brand" id="brand"></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav class="links" id="links"></nav>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <p class="badge"><i></i><span id="avail"></span></p>
+    <h1 id="heroTitle"></h1>
+    <p class="sub" id="heroSub"></p>
+    <div class="cta-row">
+      <a class="btn primary" href="#projets" id="ctaProjects"></a>
+      <a class="btn ghost" id="ctaContact" target="_blank" rel="noopener"></a>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="projets">
+    <h2>Projets sélectionnés</h2>
+    <div class="filters" id="filters" role="tablist"></div>
+    <div class="grid2" id="projectGrid"></div>
+  </section>
+
+  <section class="wrap sec" id="galerie">
+    <h2>Galerie &amp; créations à l'unité</h2>
+    <div class="masonry" id="gallery"></div>
+  </section>
+
+  <section class="wrap sec" id="services">
+    <h2>Services &amp; processus</h2>
+    <div class="grid3" id="services-grid"></div>
+    <ol class="steps" id="steps"></ol>
+  </section>
+
+  <section class="wrap sec" id="apropos">
+    <h2>À propos</h2>
+    <div class="about">
+      <img id="portrait" alt="Portrait">
+      <div>
+        <p class="lead" id="bio"></p>
+        <p id="approach"></p>
+        <h3>Outils</h3>
+        <ul class="tools" id="tools"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <h2 id="footTitle"></h2>
+    <div class="cta-row">
+      <button class="btn primary" id="copyMail"></button>
+      <a class="btn ghost" id="footWa" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="social" id="social"></div>
+    <p class="copy" id="copy"></p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-box" id="modalBox">
+    <button class="close" id="modalClose" aria-label="Fermer">&times;</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="close" id="lbClose" aria-label="Fermer">&times;</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+</div>
+<div class="toast" id="toast" role="status">Copié !</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
