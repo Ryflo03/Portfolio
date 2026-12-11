@@ -11,7 +11,7 @@ const ph = (w, h, label) => `https://placehold.co/${w}x${h}/E5E5E0/666660?text=$
 const PORTFOLIO_DATA = {
 
   // [MODIFIER ICI] Identité & coordonnées
-  brand: "Flory Mpoyi / RYFLO KREA",                       // [MODIFIER ICI] affiché en haut à gauche
+  brand: "Flory MPOYI",                       // [MODIFIER ICI] affiché en haut à gauche
   email: "mpoyi.fm@gmail.com",                  // [MODIFIER ICI]
   whatsapp: "243833810857",                          // [MODIFIER ICI] numéro international, sans + ni espaces
   whatsappMessage: "Bonjour, j'ai vu votre portfolio et j'aimerais discuter d'un projet.",
@@ -35,18 +35,18 @@ const PORTFOLIO_DATA = {
     available: true,                                 // false = badge masqué
     availableText: "Disponible pour nouveaux projets",
     title: "Identité visuelle, Design graphique, Packaging & 3D.", // [MODIFIER ICI]
-    subtitle: "[Designer graphique, UI/UX et créateur visuel basé à Kinshasa. J’accompagne les entreprises et startups de l'idée initiale jusqu'au lancement digital et physique.",
+    subtitle: "Designer graphique et créateur visuel basé à Kinshasa. J’accompagne les entreprises et startups de l'idée initiale jusqu'au lancement digital et physique.",
     ctaProjects: "Voir mes projets",
     ctaContact: "Discuter sur WhatsApp"
   },
 
-  // Filtres (les noms doivent correspondre aux catégories des projets)
+  // Filtres (les noms doivent correspondre EXACTEMENT aux catégories des projets, majuscules comprises)
   filters: ["Tous", "Identité Visuelle", "Design Graphique", "Packaging & 3D"],
 
   // [MODIFIER ICI] 4 projets phares. Image principale idéale : 1600x1067 ; secondaires : 1200x800
   projects: [
     {
-      id: "buki", title: "Buki", categories: ["Identité Visuelle", "UI/UX Design"],
+      id: "buki", title: "Buki", categories: ["Identité Visuelle", "Design Graphique"],
       tagline: "[À COMPLÉTER : une phrase d'accroche]",
       cover: ph(1600, 1067, "Visuel Buki"),
       gallery: [ph(1200, 800, "Buki 2"), ph(1200, 800, "Buki 3"), ph(1200, 800, "Buki 4")],
@@ -57,7 +57,7 @@ const PORTFOLIO_DATA = {
       impact: "[À COMPLÉTER : résultats, chiffres, retours du client.]"
     },
     {
-      id: "karibu", title: "Karibu", categories: ["UI/UX Design"],
+      id: "karibu", title: "Karibu", categories: ["Design Graphique"],
       tagline: "[À COMPLÉTER : une phrase d'accroche]",
       cover: ph(1600, 1067, "Visuel Karibu"),
       gallery: [ph(1200, 800, "Karibu 2"), ph(1200, 800, "Karibu 3"), ph(1200, 800, "Karibu 4")],
@@ -79,7 +79,7 @@ const PORTFOLIO_DATA = {
       impact: "[À COMPLÉTER : résultats, lancement, retours du client.]"
     },
     {
-      id: "yekola", title: "Yekola", categories: ["Identité Visuelle", "UI/UX Design"],
+      id: "yekola", title: "Yekola", categories: ["Identité Visuelle", "Design Graphique"],
       tagline: "[À COMPLÉTER : une phrase d'accroche]",
       cover: ph(1600, 1067, "Visuel Yekola"),
       gallery: [ph(1200, 800, "Yekola 2"), ph(1200, 800, "Yekola 3"), ph(1200, 800, "Yekola 4")],
@@ -106,7 +106,7 @@ const PORTFOLIO_DATA = {
   // [MODIFIER ICI] Services
   services: [
     { title: "Identité de marque & charte graphique", items: ["Logo et déclinaisons", "Palette et typographies", "Charte graphique PDF", "Papeterie et supports"] },
-    { title: "Design d'interfaces UI/UX", items: ["Recherche et parcours", "Wireframes", "Maquettes Figma", "Prototype cliquable"] },
+    { title: "Design graphique", items: ["Affiches et flyers", "Visuels réseaux sociaux", "Couvertures événementielles", "Supports print et digitaux"] },
     { title: "Packaging & mockups 3D", items: ["Design d'emballages", "Mockups 3D réalistes", "Visuels produit", "Fichiers prêts à imprimer"] }
   ],
 
@@ -128,5 +128,5 @@ const PORTFOLIO_DATA = {
   },
 
   // [MODIFIER ICI] Footer
-  footer: { title: "Parlons de votre prochain projet.", copyText: "Copier l'adresse e-mail", copyright: "© 2026 Votre Nom / Studio" }
+  footer: { title: "Parlons de votre prochain projet.", copyText: "Copier l'adresse e-mail", copyright: "© 2026 Flory MPOYI" }
 };
