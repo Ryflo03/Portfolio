@@ -106,13 +106,15 @@ const PORTFOLIO_DATA = {
 
   // [MODIFIER ICI] Rubrique 2 : diverses affiches (créations à l'unité)
   postersTitle: "Diverses affiches",                   // [MODIFIER ICI] titre de la rubrique
-  posters: [
+    posters: [
     { src: "assets/Application mobile (1).jpg",        caption: "Application mobile" },               // [MODIFIER ICI] image + légende
     { src: "assets/fauteuil.jpg",                      caption: "Fauteuil" },
     { src: "assets/Affiche campagne électoral.jpg",    caption: "Affiche de campagne électorale" },
-    { src: "assets/affiche électorale.jpg",            caption: "Affiche électorale" }
+    { src: "assets/affiche électorale.jpg",            caption: "Affiche électorale" },
+    { src: "assets/affiche couverture single.jpg",     caption: "Couverture de single" },
+    { src: "assets/Affiche Anniversaire.jpg",          caption: "Affiche d'anniversaire" }
   ],
-
+   
   // [MODIFIER ICI] Services
   services: [
     { title: "Identité de marque & charte graphique", items: ["Logo et déclinaisons", "Palette et typographies", "Charte graphique PDF", "Papeterie et supports"] },
