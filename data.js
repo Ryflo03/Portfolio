@@ -92,7 +92,7 @@ const PORTFOLIO_DATA = {
     }
   ],
 
-  // [MODIFIER ICI] Galerie (6 à 8 visuels). Hauteurs variées = effet masonry.
+    // [MODIFIER ICI] Galerie (6 à 10 visuels). Hauteurs variées = effet masonry.
   gallery: [
     { src: "assets/Affiche pricipale.png", caption: "Je sais qui je suis — Affiche principale" },   // [MODIFIER ICI] image + légende
     { src: "assets/Invite.png",             caption: "Je sais qui je suis — Affiche d'invité" },
@@ -100,8 +100,12 @@ const PORTFOLIO_DATA = {
     { src: "assets/Bache.png",              caption: "Je sais qui je suis — Bâche" },
     { src: "assets/Invite2.png",            caption: "Je sais qui je suis — Affiche d'invité" },
     { src: "assets/Polos.png",              caption: "Je sais qui je suis — Polos de l'événement" },
-    { src: ph(1000, 1000, "Reseaux"),       caption: "Visuel pour réseaux sociaux" },
-    { src: ph(800, 1100, "Flyer"),          caption: "Flyer promotionnel" }
+
+    // [MODIFIER ICI] Diverses affiches : remplacez le nom du fichier et la légende
+    { src: "assets/Application mobile (1).jpg",        caption: "Application mobile" },
+    { src: "assets/fauteuil.jpg",                      caption: "Fauteuil" },
+    { src: "assets/Affiche campagne électoral.jpg",    caption: "Affiche de campagne électorale" },
+    { src: "assets/affiche électorale.jpg",            caption: "Affiche électorale" }
   ],
 
   // [MODIFIER ICI] Services
