@@ -92,16 +92,16 @@ const PORTFOLIO_DATA = {
     }
   ],
 
-    // [MODIFIER ICI] Galerie (6 à 8 visuels). Hauteurs variées = effet masonry.
+  // [MODIFIER ICI] Galerie (6 à 8 visuels). Hauteurs variées = effet masonry.
   gallery: [
-    { src: "assets/Affiche Pricipale.jpg",          caption: "Je sais qui je suis — Affiche principale" },        // [MODIFIER ICI] image + légende
-    { src: "assets/Invite.jpg",     caption: "Je sais qui je suis — Affiche d'invité" },
-    { src: "assets/Rollup.jpg",           caption: "Je sais qui je suis — Roll-up" },
-    { src: "assets/Bache.jpg",            caption: "Je sais qui je suis — Bâche" },
-    { src: "assets/Invite2.jpg", caption: "Je sais qui je suis — Affiche d'invité" },
-    { src: "assets/Polos.jpg",            caption: "Je sais qui je suis — Polos de l'événement" },
-    { src: ph(1000, 1000, "Reseaux"),           caption: "Visuel pour réseaux sociaux" },
-    { src: ph(800, 1100, "Flyer"),              caption: "Flyer promotionnel" }
+    { src: "assets/Affiche pricipale.png", caption: "Je sais qui je suis — Affiche principale" },   // [MODIFIER ICI] image + légende
+    { src: "assets/Invite.png",             caption: "Je sais qui je suis — Affiche d'invité" },
+    { src: "assets/Rollup.png",             caption: "Je sais qui je suis — Roll-up" },
+    { src: "assets/Bache.png",              caption: "Je sais qui je suis — Bâche" },
+    { src: "assets/Invite2.png",            caption: "Je sais qui je suis — Affiche d'invité" },
+    { src: "assets/Polos.png",              caption: "Je sais qui je suis — Polos de l'événement" },
+    { src: ph(1000, 1000, "Reseaux"),       caption: "Visuel pour réseaux sociaux" },
+    { src: ph(800, 1100, "Flyer"),          caption: "Flyer promotionnel" }
   ],
 
   // [MODIFIER ICI] Services
@@ -115,25 +115,4 @@ const PORTFOLIO_DATA = {
   process: [
     { title: "Découverte",          text: "On échange sur votre projet, vos objectifs et votre public." },   // [MODIFIER ICI]
     { title: "Direction créative",  text: "Je propose des pistes et un moodboard à valider ensemble." },
-    { title: "Conception",          text: "Je crée les visuels, puis on ajuste en quelques allers-retours." },
-    { title: "Livraison",           text: "Vous recevez tous les fichiers prêts à l'emploi, avec un suivi." }
-  ],
-
-  // [MODIFIER ICI] À propos. Portrait idéal : 1200x1500 (4:5)
-  about: {
-    portrait: "assets/Profil.jpg", // [MODIFIER ICI] image
-    lead: "Je transforme des idées en images claires, soignées et mémorables.",           // [MODIFIER ICI]
-    bio: "Designer graphique basé à Kinshasa, je crée des identités visuelles, des supports de communication et des visuels de packaging pour des entreprises, des startups et des événements. Je travaille aussi sur mes propres projets, comme l'application Karibu.", // [MODIFIER ICI]
-    approach: "Je pars toujours de votre objectif avant de dessiner quoi que ce soit. Mon travail est simple, lisible et cohérent, et je reste proche de mes clients à chaque étape pour que le résultat leur ressemble vraiment.", // [MODIFIER ICI]
-    tools: ["Photoshop", "Illustrator", "Figma", "Affinity"]                             // [MODIFIER ICI]
-  },
-
-  // [MODIFIER ICI] Footer (le bouton e-mail ouvre la messagerie avec un message prérempli)
-  footer: {
-    title: "Parlons de votre prochain projet.",                                          // [MODIFIER ICI]
-    mailLabel: "M'écrire un e-mail",                                                     // [MODIFIER ICI] texte du bouton
-    mailSubject: "Nouveau projet — prise de contact",                                    // [MODIFIER ICI] objet du mail
-    mailBody: "Bonjour Flory,\n\nJ'ai vu votre portfolio et j'aimerais discuter d'un projet :\n\n- Type de projet :\n- Délai souhaité :\n- Budget approximatif :\n\nMerci !", // [MODIFIER ICI] message prérempli
-    copyright: "© 2026 Flory MPOYI"                                                      // [MODIFIER ICI]
-  }
-};
+    { title: "Conception",          text: "Je crée les visuels, puis
