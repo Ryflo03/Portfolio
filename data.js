@@ -49,7 +49,7 @@ const PORTFOLIO_DATA = {
     {
       id: "buki", title: "Buki", categories: ["Identité Visuelle", "Design Graphique"],
       tagline: "Une identité claire et mémorable, pensée pour se décliner partout.",   // [MODIFIER ICI]
-      cover: ph(1600, 1067, "assets/Buki.png"),                                           // [MODIFIER ICI] image
+      cover: "assets/Buki.png",                                           // [MODIFIER ICI] image
       gallery: [ph(1200, 800, "Buki 2"), ph(1200, 800, "Buki 3"), ph(1200, 800, "Buki 4")], // [MODIFIER ICI] images
       client: "Buki", role: "Direction artistique, identité visuelle", year: "2026", tools: "Illustrator, Figma, Photoshop", // [MODIFIER ICI]
       context: "Buki avait besoin d'une image de marque distinctive pour se faire reconnaître dès son lancement. Le défi : rester simple et lisible tout en se démarquant d'un marché où beaucoup de marques se ressemblent.", // [MODIFIER ICI]
@@ -60,7 +60,7 @@ const PORTFOLIO_DATA = {
     {
       id: "karibu", title: "Karibu", categories: ["Design Graphique"],
       tagline: "L'application qui simplifie l'organisation d'événements.",              // [MODIFIER ICI]
-      cover: ph(1600, 1067, "assets/Karibu.png"),                                         // [MODIFIER ICI] image
+      cover: "assets/Karibu.png",                                         // [MODIFIER ICI] image
       gallery: [ph(1200, 800, "Karibu 2"), ph(1200, 800, "Karibu 3"), ph(1200, 800, "Karibu 4")], // [MODIFIER ICI] images
       client: "Projet personnel (Karibu by ryflo)", role: "Conception de l'application et du design", year: "2026", tools: "Figma, Illustrator", // [MODIFIER ICI]
       context: "Karibu aide à créer et gérer des événements (mariages, conférences, soirées) : invitations, réponses des invités et organisation. Le défi : proposer une expérience aussi fluide et soignée que les grandes applications du quotidien.", // [MODIFIER ICI]
@@ -71,7 +71,7 @@ const PORTFOLIO_DATA = {
     {
       id: "imani", title: "Imani", categories: ["Identité Visuelle", "Packaging & 3D"],
       tagline: "Une marque et un emballage qui donnent envie de prendre le produit en main.", // [MODIFIER ICI]
-      cover: ph(1600, 1067, "assets/Imani.png"),                                          // [MODIFIER ICI] image
+      cover: "assets/Imani.png",                                          // [MODIFIER ICI] image
       gallery: [ph(1200, 800, "Imani 2"), ph(1200, 800, "Imani 3"), ph(1200, 800, "Imani 4")], // [MODIFIER ICI] images
       client: "Imani", role: "Identité visuelle, packaging, mockups 3D", year: "2026", tools: "Illustrator, Photoshop, Mockups 3D", // [MODIFIER ICI]
       context: "Imani souhaitait lancer un produit avec une présence forte en rayon comme en ligne. Le défi : créer une marque crédible et un packaging qui se remarque sans surcharger.", // [MODIFIER ICI]
@@ -82,7 +82,7 @@ const PORTFOLIO_DATA = {
     {
       id: "yekola", title: "Yekola", categories: ["Identité Visuelle", "Design Graphique"],
       tagline: "Une identité accessible et moderne pour l'éducation.",                  // [MODIFIER ICI]
-      cover: ph(1600, 1067, "assets/Yekola.png"),                                         // [MODIFIER ICI] image
+      cover: "assets/Yekola.png",                                         // [MODIFIER ICI] image
       gallery: [ph(1200, 800, "Yekola 2"), ph(1200, 800, "Yekola 3"), ph(1200, 800, "Yekola 4")], // [MODIFIER ICI] images
       client: "Yekola", role: "Identité visuelle, supports graphiques", year: "2026", tools: "Illustrator, Figma, Photoshop", // [MODIFIER ICI]
       context: "Yekola avait besoin d'une identité qui inspire confiance aux familles tout en restant moderne et proche des jeunes. Le défi : trouver un ton sérieux sans être froid.", // [MODIFIER ICI]
@@ -121,7 +121,7 @@ const PORTFOLIO_DATA = {
 
   // [MODIFIER ICI] À propos. Portrait idéal : 1200x1500 (4:5)
   about: {
-    portrait: "assets/profil.jpg", // [MODIFIER ICI] image
+    portrait: "assets/Profil.jpg", // [MODIFIER ICI] image
     lead: "Je transforme des idées en images claires, soignées et mémorables.",           // [MODIFIER ICI]
     bio: "Designer graphique basé à Kinshasa, je crée des identités visuelles, des supports de communication et des visuels de packaging pour des entreprises, des startups et des événements. Je travaille aussi sur mes propres projets, comme l'application Karibu.", // [MODIFIER ICI]
     approach: "Je pars toujours de votre objectif avant de dessiner quoi que ce soit. Mon travail est simple, lisible et cohérent, et je reste proche de mes clients à chaque étape pour que le résultat leur ressemble vraiment.", // [MODIFIER ICI]
