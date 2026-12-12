@@ -64,15 +64,21 @@
   $('lightbox').onclick = e => { if (e.target.tagName !== 'IMG') closeAll(); };
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
 
-  /* Galerie + lightbox */
-  D.gallery.forEach(g => {
-    const b = el('button', 'reveal', `<img src="${esc(g.src)}" alt="${esc(g.caption)}" loading="lazy">`);
-    b.onclick = () => {
-      lastFocus = b; $('lbImg').src = g.src; $('lbImg').alt = g.caption; $('lbCap').textContent = g.caption;
-      $('lightbox').classList.add('open'); $('lightbox').setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; $('lbClose').focus();
-    };
-    $('gallery').appendChild(b);
-  });
+  /* Galeries + lightbox (couverture événementielle et diverses affiches) */
+  function renderGallery(list, target) {
+    list.forEach(g => {
+      const b = el('button', 'reveal', `<img src="${esc(g.src)}" alt="${esc(g.caption)}" loading="lazy">`);
+      b.onclick = () => {
+        lastFocus = b; $('lbImg').src = g.src; $('lbImg').alt = g.caption; $('lbCap').textContent = g.caption;
+        $('lightbox').classList.add('open'); $('lightbox').setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; $('lbClose').focus();
+      };
+      $(target).appendChild(b);
+    });
+  }
+  $('galleryTitle').textContent = D.galleryTitle;
+  $('postersTitle').textContent = D.postersTitle;
+  renderGallery(D.gallery, 'gallery');
+  renderGallery(D.posters, 'posters');
 
   /* Services & processus */
   D.services.forEach(s => $('services-grid').appendChild(el('div', 'svc reveal',
