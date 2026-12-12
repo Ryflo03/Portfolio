@@ -24,7 +24,8 @@ const PORTFOLIO_DATA = {
   // [MODIFIER ICI] Navigation
   nav: [
     { label: "Projets",  href: "#projets" },
-    { label: "Galerie",  href: "#galerie" },
+    { label: "Événement", href: "#galerie" },
+    { label: "Affiches", href: "#affiches" },
     { label: "Services", href: "#services" },
     { label: "À propos", href: "#apropos" }
   ],
@@ -92,17 +93,21 @@ const PORTFOLIO_DATA = {
     }
   ],
 
-    // [MODIFIER ICI] Galerie (6 à 10 visuels). Hauteurs variées = effet masonry.
+  // [MODIFIER ICI] Rubrique 1 : couverture événementielle
+  galleryTitle: "Couverture événementielle",           // [MODIFIER ICI] titre de la rubrique
   gallery: [
     { src: "assets/Affiche pricipale.png", caption: "Je sais qui je suis — Affiche principale" },   // [MODIFIER ICI] image + légende
     { src: "assets/Invite.png",             caption: "Je sais qui je suis — Affiche d'invité" },
     { src: "assets/Rollup.png",             caption: "Je sais qui je suis — Roll-up" },
     { src: "assets/Bache.png",              caption: "Je sais qui je suis — Bâche" },
     { src: "assets/Invite2.png",            caption: "Je sais qui je suis — Affiche d'invité" },
-    { src: "assets/Polos.png",              caption: "Je sais qui je suis — Polos de l'événement" },
+    { src: "assets/Polos.png",              caption: "Je sais qui je suis — Polos de l'événement" }
+  ],
 
-    // [MODIFIER ICI] Diverses affiches : remplacez le nom du fichier et la légende
-    { src: "assets/Application mobile (1).jpg",        caption: "Application mobile" },
+  // [MODIFIER ICI] Rubrique 2 : diverses affiches (créations à l'unité)
+  postersTitle: "Diverses affiches",                   // [MODIFIER ICI] titre de la rubrique
+  posters: [
+    { src: "assets/Application mobile (1).jpg",        caption: "Application mobile" },               // [MODIFIER ICI] image + légende
     { src: "assets/fauteuil.jpg",                      caption: "Fauteuil" },
     { src: "assets/Affiche campagne électoral.jpg",    caption: "Affiche de campagne électorale" },
     { src: "assets/affiche électorale.jpg",            caption: "Affiche électorale" }
