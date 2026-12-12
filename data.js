@@ -92,16 +92,16 @@ const PORTFOLIO_DATA = {
     }
   ],
 
-  // [MODIFIER ICI] Galerie (6 à 8 visuels). Hauteurs variées = effet masonry.
+    // [MODIFIER ICI] Galerie (6 à 8 visuels). Hauteurs variées = effet masonry.
   gallery: [
-    { src: ph(900, 1200, "Affiche"),        caption: "Affiche événementielle" },        // [MODIFIER ICI] image + légende
-    { src: ph(1200, 800, "Couverture"),     caption: "Couverture d'événement" },
-    { src: ph(1000, 1000, "Reseaux"),       caption: "Visuel pour réseaux sociaux" },
-    { src: ph(800, 1100, "Flyer"),          caption: "Flyer promotionnel" },
-    { src: ph(1200, 800, "Couverture 2"),   caption: "Couverture d'événement" },
-    { src: ph(900, 1200, "Affiche 2"),      caption: "Affiche de concert" },
-    { src: ph(1000, 1000, "Reseaux 2"),     caption: "Série de publications pour une marque" },
-    { src: ph(800, 1100, "Flyer 2"),        caption: "Flyer d'invitation" }
+    { src: "assets/Affiche Pricipale.jpg",          caption: "Je sais qui je suis — Affiche principale" },        // [MODIFIER ICI] image + légende
+    { src: "assets/Invite.jpg",     caption: "Je sais qui je suis — Affiche d'invité" },
+    { src: "assets/Rollup.jpg",           caption: "Je sais qui je suis — Roll-up" },
+    { src: "assets/Bache.jpg",            caption: "Je sais qui je suis — Bâche" },
+    { src: "assets/Invite2.jpg", caption: "Je sais qui je suis — Affiche d'invité" },
+    { src: "assets/Polos.jpg",            caption: "Je sais qui je suis — Polos de l'événement" },
+    { src: ph(1000, 1000, "Reseaux"),           caption: "Visuel pour réseaux sociaux" },
+    { src: ph(800, 1100, "Flyer"),              caption: "Flyer promotionnel" }
   ],
 
   // [MODIFIER ICI] Services
