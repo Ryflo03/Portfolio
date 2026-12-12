@@ -50,7 +50,7 @@ const PORTFOLIO_DATA = {
       id: "buki", title: "Buki", categories: ["Identité Visuelle", "Design Graphique"],
       tagline: "Une identité claire et mémorable, pensée pour se décliner partout.",   // [MODIFIER ICI]
       cover: "assets/Buki.png",                                           // [MODIFIER ICI] image
-      gallery: "assets/Buki 1.png", "assets/Buki 2.png", "assets/Buki 3.png", // [MODIFIER ICI] images
+      gallery: ["assets/Buki 1.png", "assets/Buki 2.png", "assets/Buki 3.png"], // [MODIFIER ICI] images
       client: "Buki", role: "Direction artistique, identité visuelle", year: "2026", tools: "Illustrator, Figma, Photoshop", // [MODIFIER ICI]
       context: "Buki avait besoin d'une image de marque distinctive pour se faire reconnaître dès son lancement. Le défi : rester simple et lisible tout en se démarquant d'un marché où beaucoup de marques se ressemblent.", // [MODIFIER ICI]
       direction: "Un logo épuré, une palette limitée et une typographie lisible. Chaque choix visuel a été testé sur plusieurs supports pour garantir la cohérence, du petit écran de téléphone à l'affiche.", // [MODIFIER ICI]
@@ -61,7 +61,7 @@ const PORTFOLIO_DATA = {
       id: "karibu", title: "Karibu", categories: ["Design Graphique"],
       tagline: "L'application qui simplifie l'organisation d'événements.",              // [MODIFIER ICI]
       cover: "assets/Karibu.png",                                         // [MODIFIER ICI] image
-      gallery: "assets/Karibu 1.png", "assets/Karibu 2.png", ph(1200, 800, "Karibu 3"), // [MODIFIER ICI] images
+      gallery: ["assets/Karibu 1.png", "assets/Karibu 2.png", ph(1200, 800, "Karibu 3")], // [MODIFIER ICI] images
       client: "Projet personnel (Karibu by ryflo)", role: "Conception de l'application et du design", year: "2026", tools: "Figma, Illustrator", // [MODIFIER ICI]
       context: "Karibu aide à créer et gérer des événements (mariages, conférences, soirées) : invitations, réponses des invités et organisation. Le défi : proposer une expérience aussi fluide et soignée que les grandes applications du quotidien.", // [MODIFIER ICI]
       direction: "Un univers noir, blanc et doré tiré du logo, des écrans aérés et des chargements en formes grisées plutôt qu'un indicateur qui tourne. Le tout suit un système de composants cohérent d'un écran à l'autre.", // [MODIFIER ICI]
@@ -83,7 +83,7 @@ const PORTFOLIO_DATA = {
       id: "yekola", title: "Yekola", categories: ["Identité Visuelle", "Design Graphique"],
       tagline: "Une identité accessible et moderne pour l'éducation.",                  // [MODIFIER ICI]
       cover: "assets/Yekola.png",                                         // [MODIFIER ICI] image
-      gallery: "assets/Yekola 1.png", "assets/Yekola 2.png", "assets/Yekola 3.png", // [MODIFIER ICI] images
+      gallery: ["assets/Yekola 1.png", "assets/Yekola 2.png", "assets/Yekola 3.png"], // [MODIFIER ICI] images
       client: "Yekola", role: "Identité visuelle, supports graphiques", year: "2026", tools: "Illustrator, Figma, Photoshop", // [MODIFIER ICI]
       context: "Yekola avait besoin d'une identité qui inspire confiance aux familles tout en restant moderne et proche des jeunes. Le défi : trouver un ton sérieux sans être froid.", // [MODIFIER ICI]
       direction: "Des formes arrondies, des couleurs vives mais maîtrisées et une typographie très lisible. Le ton visuel est accueillant et le système graphique reste simple à reproduire.", // [MODIFIER ICI]
